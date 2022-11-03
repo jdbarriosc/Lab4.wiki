@@ -11,6 +11,3 @@ Integrantes:
 * Juan Diego Barrios (jd.barriosc) 
 * Alejandro Ahogado Prieto (a.ahogado) 
 
-## Entregables
-* Notebook: 
-* Informe: 
